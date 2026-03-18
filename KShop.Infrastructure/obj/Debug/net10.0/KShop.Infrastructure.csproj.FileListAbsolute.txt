@@ -1,0 +1,15 @@
+D:\dot-net\KShop\KShop.Infrastructure\bin\Debug\net10.0\KShop.Infrastructure.deps.json
+D:\dot-net\KShop\KShop.Infrastructure\bin\Debug\net10.0\KShop.Infrastructure.dll
+D:\dot-net\KShop\KShop.Infrastructure\bin\Debug\net10.0\KShop.Infrastructure.pdb
+D:\dot-net\KShop\KShop.Infrastructure\bin\Debug\net10.0\KShop.ApplicationCore.dll
+D:\dot-net\KShop\KShop.Infrastructure\bin\Debug\net10.0\KShop.ApplicationCore.pdb
+D:\dot-net\KShop\KShop.Infrastructure\obj\Debug\net10.0\KShop.Infrastructure.csproj.AssemblyReference.cache
+D:\dot-net\KShop\KShop.Infrastructure\obj\Debug\net10.0\KShop.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\dot-net\KShop\KShop.Infrastructure\obj\Debug\net10.0\KShop.Infrastructure.AssemblyInfoInputs.cache
+D:\dot-net\KShop\KShop.Infrastructure\obj\Debug\net10.0\KShop.Infrastructure.AssemblyInfo.cs
+D:\dot-net\KShop\KShop.Infrastructure\obj\Debug\net10.0\KShop.Infrastructure.csproj.CoreCompileInputs.cache
+D:\dot-net\KShop\KShop.Infrastructure\obj\Debug\net10.0\KShop.In.FA2BB1F2.Up2Date
+D:\dot-net\KShop\KShop.Infrastructure\obj\Debug\net10.0\KShop.Infrastructure.dll
+D:\dot-net\KShop\KShop.Infrastructure\obj\Debug\net10.0\refint\KShop.Infrastructure.dll
+D:\dot-net\KShop\KShop.Infrastructure\obj\Debug\net10.0\KShop.Infrastructure.pdb
+D:\dot-net\KShop\KShop.Infrastructure\obj\Debug\net10.0\ref\KShop.Infrastructure.dll

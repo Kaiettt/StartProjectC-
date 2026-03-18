@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".dockerignore" />
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="KShop.api/KShop.api.csproj" />
+    <Project Path="KShop.ApplicationCore/KShop.ApplicationCore.csproj" Id="24264c3e-8564-4bcb-854d-de5791be072f" />
+    <Project Path="KShop.Infrastructure/KShop.Infrastructure.csproj" Id="0db7e169-dc77-4a87-968c-9c25a29a5a43" />
+  </Folder>
+</Solution>

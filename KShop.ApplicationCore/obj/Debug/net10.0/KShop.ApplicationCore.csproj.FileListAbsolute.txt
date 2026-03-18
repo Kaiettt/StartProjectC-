@@ -1,0 +1,11 @@
+D:\dot-net\KShop\KShop.ApplicationCore\bin\Debug\net10.0\KShop.ApplicationCore.deps.json
+D:\dot-net\KShop\KShop.ApplicationCore\bin\Debug\net10.0\KShop.ApplicationCore.dll
+D:\dot-net\KShop\KShop.ApplicationCore\bin\Debug\net10.0\KShop.ApplicationCore.pdb
+D:\dot-net\KShop\KShop.ApplicationCore\obj\Debug\net10.0\KShop.ApplicationCore.GeneratedMSBuildEditorConfig.editorconfig
+D:\dot-net\KShop\KShop.ApplicationCore\obj\Debug\net10.0\KShop.ApplicationCore.AssemblyInfoInputs.cache
+D:\dot-net\KShop\KShop.ApplicationCore\obj\Debug\net10.0\KShop.ApplicationCore.AssemblyInfo.cs
+D:\dot-net\KShop\KShop.ApplicationCore\obj\Debug\net10.0\KShop.ApplicationCore.csproj.CoreCompileInputs.cache
+D:\dot-net\KShop\KShop.ApplicationCore\obj\Debug\net10.0\KShop.ApplicationCore.dll
+D:\dot-net\KShop\KShop.ApplicationCore\obj\Debug\net10.0\refint\KShop.ApplicationCore.dll
+D:\dot-net\KShop\KShop.ApplicationCore\obj\Debug\net10.0\KShop.ApplicationCore.pdb
+D:\dot-net\KShop\KShop.ApplicationCore\obj\Debug\net10.0\ref\KShop.ApplicationCore.dll

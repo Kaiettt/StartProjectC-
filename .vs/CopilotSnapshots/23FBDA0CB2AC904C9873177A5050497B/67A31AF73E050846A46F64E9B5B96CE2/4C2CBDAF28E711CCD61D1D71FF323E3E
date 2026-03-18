@@ -1,0 +1,33 @@
+﻿version: '3.8'
+
+services:
+  kshop-api:
+    build:
+      context: .
+      dockerfile: src/KShop.api/Dockerfile
+    container_name: kshop-api
+    restart: on-failure
+    ports:
+      - "5000:80"
+    depends_on:
+      - sqlserver
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      # Quan trọng: Thêm TrustServerCertificate=True để tránh lỗi SSL trong Docker
+      - ConnectionStrings__DefaultConnection=Server=sqlserver,1433;Database=KShopDb;User Id=sa;Password=Password123!;TrustServerCertificate=True;
+
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: kshop-sqlserver
+    restart: always
+    environment:
+      - ACCEPT_EULA=Y
+      - MSSQL_SA_PASSWORD=Password123!
+    ports:
+      - "1433:1433"
+    volumes:
+      - sql_data:/var/opt/mssql
+
+# Lỗi cũ của bạn nằm ở đây: volumes phải nằm riêng biệt ở ngoài cùng
+volumes:
+  sql_data:
